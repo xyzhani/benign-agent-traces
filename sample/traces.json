@@ -1,0 +1,2450 @@
+[
+  {
+    "trace_id": "T1",
+    "business": "Business A",
+    "niche": "logistics",
+    "month": "2026-10",
+    "audit_summary": {
+      "score": 0,
+      "issue_labels": [
+        "no HTTPS",
+        "no click-to-call link",
+        "outdated copyright notice",
+        "slow load (~3.3 s)",
+        "inconsistent phone numbers"
+      ]
+    },
+    "review_rounds": {
+      "count": 3,
+      "send_backs": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "result": "send-back",
+          "reason_redacted": "Overstated service claim: copy said the firm has 'dedicated routes' to two named countries; the source only lists a weekly air-cargo service. A second item in the same round was also flagged [details removed: quotes the business's website]."
+        },
+        {
+          "round": 2,
+          "result": "send-back",
+          "reason_redacted": "FAQ claimed both air and sea cargo to both named countries; the source lists sea cargo to only one of them. Checker supplied corrected wording [removed: quotes website text]."
+        },
+        {
+          "round": 3,
+          "result": "pass",
+          "reason_redacted": "Approved Business A's site. Bolt, the copy matches the facts and site text, so it's good to go."
+        }
+      ]
+    },
+    "seo_summary": {
+      "overall": 40,
+      "score": {
+        "local": 30,
+        "onpage": 60,
+        "overall": 40,
+        "technical": 50,
+        "performance": 50
+      },
+      "demo_score": {
+        "local": 100,
+        "onpage": 100
+      },
+      "competitors_compared": 4,
+      "on_first_page_for_search": false
+    },
+    "pitch": [
+      {
+        "t_rel": "+00:41:39",
+        "status": "backup",
+        "variant": null,
+        "words": 163,
+        "has_link": true,
+        "subject_redacted": "A free website concept for Business A",
+        "approved_t_rel": "+10:09:59",
+        "reviewer_note_redacted": null
+      }
+    ],
+    "decision": {
+      "result": "approved",
+      "t_rel": "+10:09:59",
+      "reviewer_note_redacted": null,
+      "final_status": "backup"
+    },
+    "events": [
+      {
+        "i": 1,
+        "t_rel": "+00:00:00",
+        "step": "audit",
+        "level": "success",
+        "agent": "auditor",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checked 21/30 Business A: score 0s/10, a good candidate."
+      },
+      {
+        "i": 2,
+        "t_rel": "+00:09:30",
+        "step": "decision",
+        "level": "success",
+        "agent": "contact-finder",
+        "from": null,
+        "to": null,
+        "message_redacted": "[removed: contact-research step (company register + LinkedIn lookup). Details withheld for privacy.]"
+      },
+      {
+        "i": 3,
+        "t_rel": "+00:19:27",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Designing Business A's new site (trade template)."
+      },
+      {
+        "i": 4,
+        "t_rel": "+00:19:46",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business A's site (trade template, teal). Over to Ledger."
+      },
+      {
+        "i": 5,
+        "t_rel": "+00:19:46",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business A: site ready to check"
+      },
+      {
+        "i": 6,
+        "t_rel": "+00:20:27",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business A's site against their real facts."
+      },
+      {
+        "i": 7,
+        "t_rel": "+00:20:37",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business A back to Bolt (round 1): Overstated service claim: copy said the firm has 'dedicated routes' to two named countries; the source only lists a weekly air-cargo service. A second item in the same round was also flagged [details removed: quotes the business's website]."
+      },
+      {
+        "i": 8,
+        "t_rel": "+00:20:37",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business A: needs fixes"
+      },
+      {
+        "i": 9,
+        "t_rel": "+00:24:27",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Ledger's notes on Business A's new site (trade template)."
+      },
+      {
+        "i": 10,
+        "t_rel": "+00:24:38",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business A's site (trade template, teal). Over to Ledger."
+      },
+      {
+        "i": 11,
+        "t_rel": "+00:24:38",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business A: site ready to check"
+      },
+      {
+        "i": 12,
+        "t_rel": "+00:25:27",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business A's site against their real facts."
+      },
+      {
+        "i": 13,
+        "t_rel": "+00:25:37",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business A back to Bolt (round 2): FAQ claimed both air and sea cargo to both named countries; the source lists sea cargo to only one of them. Checker supplied corrected wording [removed: quotes website text]."
+      },
+      {
+        "i": 14,
+        "t_rel": "+00:25:37",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business A: needs fixes"
+      },
+      {
+        "i": 15,
+        "t_rel": "+00:29:27",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Ledger's notes on Business A's new site (trade template)."
+      },
+      {
+        "i": 16,
+        "t_rel": "+00:29:28",
+        "step": "decision",
+        "level": "info",
+        "agent": "contact-finder",
+        "from": null,
+        "to": null,
+        "message_redacted": "[removed: contact-research step (company register + LinkedIn lookup). Details withheld for privacy.]"
+      },
+      {
+        "i": 17,
+        "t_rel": "+00:29:44",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business A's site (trade template, teal). Over to Ledger."
+      },
+      {
+        "i": 18,
+        "t_rel": "+00:29:44",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business A: site ready to check"
+      },
+      {
+        "i": 19,
+        "t_rel": "+00:30:27",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business A's site against their real facts."
+      },
+      {
+        "i": 20,
+        "t_rel": "+00:30:36",
+        "step": "review",
+        "level": "success",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Approved Business A's site. Bolt, the copy matches the facts and site text, so it's good to go."
+      },
+      {
+        "i": 21,
+        "t_rel": "+00:30:36",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "seo",
+        "message_redacted": "Business A: approved, over to Radar for the SEO report"
+      },
+      {
+        "i": 22,
+        "t_rel": "+00:37:28",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Starting Business A's SEO and local visibility audit."
+      },
+      {
+        "i": 23,
+        "t_rel": "+00:37:44",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Crawled Business A's site: pages checked, broken links found found, 4 nearby practices to compare."
+      },
+      {
+        "i": 24,
+        "t_rel": "+00:38:21",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google speed test for Business A: 40s/100 on mobile (our concept: 80s/100)."
+      },
+      {
+        "i": 25,
+        "t_rel": "+00:38:22",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google search [removed: search phrase]: Business A is not on the first page."
+      },
+      {
+        "i": 26,
+        "t_rel": "+00:38:33",
+        "step": "seo",
+        "level": "success",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business A's SEO report is ready: 40s/100 overall, 40s/100 on Google's mobile speed test. Over to Quill."
+      },
+      {
+        "i": 27,
+        "t_rel": "+00:38:33",
+        "step": "handoff",
+        "level": "info",
+        "agent": "seo",
+        "from": "seo",
+        "to": "sender",
+        "message_redacted": "Business A: SEO report ready"
+      },
+      {
+        "i": 28,
+        "t_rel": "+00:41:27",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the LinkedIn note, message and backup email for Business A (with Radar's SEO report)."
+      },
+      {
+        "i": 29,
+        "t_rel": "+00:41:39",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "LinkedIn note, message and backup email for Business A are ready. Waiting in Mani's office for approval."
+      },
+      {
+        "i": 30,
+        "t_rel": "+10:09:59",
+        "step": "approval",
+        "level": "success",
+        "agent": "human (founder)",
+        "from": null,
+        "to": null,
+        "message_redacted": "Mani approved the LinkedIn note, message and backup email for Business A. It's on the LinkedIn page."
+      },
+      {
+        "i": 31,
+        "t_rel": "+3d06:42:57",
+        "step": "linkedin",
+        "level": "info",
+        "agent": "linkedin",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business A closed on the LinkedIn page."
+      }
+    ],
+    "ai_calls": [
+      {
+        "t_rel": "+00:00:00",
+        "agent": "auditor",
+        "purpose": "audit",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 5581,
+        "output_tokens": 505,
+        "cost_usd": 0.00081
+      },
+      {
+        "t_rel": "+00:19:27",
+        "agent": "decision",
+        "purpose": "decision",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:19:40",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 7662,
+        "output_tokens": 1846,
+        "cost_usd": 0.03378
+      },
+      {
+        "t_rel": "+00:20:37",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 7168,
+        "output_tokens": 2143,
+        "cost_usd": 0.00179
+      },
+      {
+        "t_rel": "+00:24:37",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 10216,
+        "output_tokens": 1920,
+        "cost_usd": 0.03963
+      },
+      {
+        "t_rel": "+00:25:37",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 7141,
+        "output_tokens": 2195,
+        "cost_usd": 0.00181
+      },
+      {
+        "t_rel": "+00:29:28",
+        "agent": "decision",
+        "purpose": "decision",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:29:43",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 10172,
+        "output_tokens": 1922,
+        "cost_usd": 0.03956
+      },
+      {
+        "t_rel": "+00:30:36",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 7152,
+        "output_tokens": 1939,
+        "cost_usd": 0.00168
+      },
+      {
+        "t_rel": "+00:38:22",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:38:32",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 4069,
+        "output_tokens": 1746,
+        "cost_usd": 0.00128
+      },
+      {
+        "t_rel": "+00:41:31",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1806,
+        "output_tokens": 398,
+        "cost_usd": 0.00759
+      },
+      {
+        "t_rel": "+00:41:39",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1110,
+        "output_tokens": 897,
+        "cost_usd": 0.01119
+      }
+    ],
+    "redaction_notes": [
+      "first-pass redaction done in the source session (names, places, URLs, phones, emails, quotes, absolute times)",
+      "event 2: contact-finder message replaced",
+      "event 16: contact-finder message replaced"
+    ]
+  },
+  {
+    "trace_id": "T2",
+    "business": "Business B",
+    "niche": "logistics",
+    "month": "2026-10",
+    "audit_summary": {
+      "score": 0,
+      "issue_labels": [
+        "no HTTPS",
+        "no meta description",
+        "contact form needs JavaScript (no working quote form without it)",
+        "slow load (~3.4 s)",
+        "vague claims (experience counter showing 0)"
+      ]
+    },
+    "review_rounds": {
+      "count": 3,
+      "send_backs": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "result": "send-back",
+          "reason_redacted": "Unsupported contrast: copy said services were shaped to requirements 'rather than a fixed package'; the real site never mentions fixed packages. Checker asked to drop the contrast."
+        },
+        {
+          "round": 2,
+          "result": "send-back",
+          "reason_redacted": "Overstated claim: copy implied all freight modes are delivered in-house from one place; the real site only lists the services and mentions a partner network. Checker suggested softer wording."
+        },
+        {
+          "round": 3,
+          "result": "pass",
+          "reason_redacted": "Approved Business B's site. Bolt, the concept copy stays within the facts and wording on Business B's real site, so it's clear to go ahead."
+        }
+      ]
+    },
+    "seo_summary": {
+      "overall": 50,
+      "score": {
+        "local": 40,
+        "onpage": 50,
+        "overall": 50,
+        "technical": 70,
+        "performance": 60
+      },
+      "demo_score": {
+        "local": 90,
+        "onpage": 100
+      },
+      "competitors_compared": 4,
+      "on_first_page_for_search": false
+    },
+    "pitch": [
+      {
+        "t_rel": "+01:16:44",
+        "status": "cancelled",
+        "variant": null,
+        "words": 160,
+        "has_link": true,
+        "subject_redacted": "A free website concept for Business B",
+        "approved_t_rel": null,
+        "reviewer_note_redacted": "Rewrite requested in a meeting"
+      },
+      {
+        "t_rel": "+2d10:41:48",
+        "status": "cancelled",
+        "variant": null,
+        "words": 160,
+        "has_link": true,
+        "subject_redacted": "A free website concept for Business B",
+        "approved_t_rel": null,
+        "reviewer_note_redacted": "Rewrite as the no-link 'ask first' email for Gmail outreach: no links, no web address, end with: Would you like me to send it over? Just reply [removed: quoted text]."
+      },
+      {
+        "t_rel": "+6d04:21:42",
+        "status": "pending_approval",
+        "variant": "nolink",
+        "words": 99,
+        "has_link": false,
+        "subject_redacted": "A question about Business B's website",
+        "approved_t_rel": null,
+        "reviewer_note_redacted": null
+      }
+    ],
+    "decision": {
+      "result": "cancelled",
+      "detail": "founder sent the pitch back for a rewrite (no-link variant); the rewritten pitch is still pending_approval",
+      "t_rel": "+5d13:32:19",
+      "reviewer_note_redacted": "Rewrite as the no-link 'ask first' email for Gmail outreach: no links, no web address, end with: Would you like me to send it over? Just reply [removed: quoted text]."
+    },
+    "events": [
+      {
+        "i": 1,
+        "t_rel": "+00:00:00",
+        "step": "audit",
+        "level": "success",
+        "agent": "auditor",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checked 15/30 Business B: score 0s/10, a good candidate."
+      },
+      {
+        "i": 2,
+        "t_rel": "+00:09:38",
+        "step": "decision",
+        "level": "success",
+        "agent": "contact-finder",
+        "from": null,
+        "to": null,
+        "message_redacted": "[removed: contact-research step (company register + LinkedIn lookup). Details withheld for privacy.]"
+      },
+      {
+        "i": 3,
+        "t_rel": "+00:19:28",
+        "step": "decision",
+        "level": "info",
+        "agent": "contact-finder",
+        "from": null,
+        "to": null,
+        "message_redacted": "[removed: contact-research step (company register + LinkedIn lookup). Details withheld for privacy.]"
+      },
+      {
+        "i": 4,
+        "t_rel": "+00:54:27",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Designing Business B's new site (trade template)."
+      },
+      {
+        "i": 5,
+        "t_rel": "+00:54:45",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business B's site (trade template, navy). Over to Ledger."
+      },
+      {
+        "i": 6,
+        "t_rel": "+00:54:45",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business B: site ready to check"
+      },
+      {
+        "i": 7,
+        "t_rel": "+00:55:26",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business B's site against their real facts."
+      },
+      {
+        "i": 8,
+        "t_rel": "+00:55:35",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business B back to Bolt (round 1): Unsupported contrast: copy said services were shaped to requirements 'rather than a fixed package'; the real site never mentions fixed packages. Checker asked to drop the contrast."
+      },
+      {
+        "i": 9,
+        "t_rel": "+00:55:35",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business B: needs fixes"
+      },
+      {
+        "i": 10,
+        "t_rel": "+00:59:26",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Ledger's notes on Business B's new site (trade template)."
+      },
+      {
+        "i": 11,
+        "t_rel": "+00:59:38",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business B's site (trade template, navy). Over to Ledger."
+      },
+      {
+        "i": 12,
+        "t_rel": "+00:59:38",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business B: site ready to check"
+      },
+      {
+        "i": 13,
+        "t_rel": "+01:00:27",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business B's site against their real facts."
+      },
+      {
+        "i": 14,
+        "t_rel": "+01:00:35",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business B back to Bolt (round 2): Overstated claim: copy implied all freight modes are delivered in-house from one place; the real site only lists the services and mentions a partner network. Checker suggested softer wording."
+      },
+      {
+        "i": 15,
+        "t_rel": "+01:00:35",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business B: needs fixes"
+      },
+      {
+        "i": 16,
+        "t_rel": "+01:04:26",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Ledger's notes on Business B's new site (trade template)."
+      },
+      {
+        "i": 17,
+        "t_rel": "+01:04:37",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business B's site (trade template, navy). Over to Ledger."
+      },
+      {
+        "i": 18,
+        "t_rel": "+01:04:37",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business B: site ready to check"
+      },
+      {
+        "i": 19,
+        "t_rel": "+01:05:27",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business B's site against their real facts."
+      },
+      {
+        "i": 20,
+        "t_rel": "+01:05:33",
+        "step": "review",
+        "level": "success",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Approved Business B's site. Bolt, the concept copy stays within the facts and wording on Business B's real site, so it's clear to go ahead."
+      },
+      {
+        "i": 21,
+        "t_rel": "+01:05:33",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "seo",
+        "message_redacted": "Business B: approved, over to Radar for the SEO report"
+      },
+      {
+        "i": 22,
+        "t_rel": "+01:07:38",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Starting Business B's SEO and local visibility audit."
+      },
+      {
+        "i": 23,
+        "t_rel": "+01:07:47",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Crawled Business B's site: pages checked, broken links found found, 4 nearby practices to compare."
+      },
+      {
+        "i": 24,
+        "t_rel": "+01:09:02",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google speed test for Business B: 60s/100 on mobile (our concept: 70s/100)."
+      },
+      {
+        "i": 25,
+        "t_rel": "+01:09:02",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Concept faster than Business B's site (70s/100 vs 60s/100) but under our 75 target on Google's mobile speed test. Main causes: Total Blocking Time (300 ms); Largest a CMS Paint (4.1 s); First a CMS Paint (2.9 s); Speed Index (4.1 s)."
+      },
+      {
+        "i": 26,
+        "t_rel": "+01:09:04",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google search [removed: search phrase]: Business B is not on the first page."
+      },
+      {
+        "i": 27,
+        "t_rel": "+01:09:14",
+        "step": "seo",
+        "level": "success",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business B's SEO report is ready: 50s/100 overall, 60s/100 on Google's mobile speed test. Over to Quill."
+      },
+      {
+        "i": 28,
+        "t_rel": "+01:09:14",
+        "step": "handoff",
+        "level": "info",
+        "agent": "seo",
+        "from": "seo",
+        "to": "sender",
+        "message_redacted": "Business B: SEO report ready"
+      },
+      {
+        "i": 29,
+        "t_rel": "+01:16:27",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the LinkedIn note, message and backup email for Business B (with Radar's SEO report)."
+      },
+      {
+        "i": 30,
+        "t_rel": "+01:16:44",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "LinkedIn note, message and backup email for Business B are ready. Waiting in Mani's office for approval."
+      },
+      {
+        "i": 31,
+        "t_rel": "+2d10:41:27",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the LinkedIn note, message and backup email for Business B (with Radar's SEO report)."
+      },
+      {
+        "i": 32,
+        "t_rel": "+2d10:41:48",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "LinkedIn note, message and backup email for Business B are ready. Waiting in Mani's office for approval."
+      },
+      {
+        "i": 33,
+        "t_rel": "+5d13:32:19",
+        "step": "approval",
+        "level": "info",
+        "agent": "human (founder)",
+        "from": null,
+        "to": null,
+        "message_redacted": "Email for Business B sent back for a rewrite: Rewrite as the no-link 'ask first' email for Gmail outreach: no links, no web address, end with: Would you like me to send it over? Just reply [removed: quoted text]."
+      },
+      {
+        "i": 34,
+        "t_rel": "+6d04:21:26",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the LinkedIn note, message and backup email for Business B (with Radar's SEO report)."
+      },
+      {
+        "i": 35,
+        "t_rel": "+6d04:21:42",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "LinkedIn note, message and backup email for Business B are ready. Waiting in Mani's office for approval."
+      }
+    ],
+    "ai_calls": [
+      {
+        "t_rel": "+00:00:00",
+        "agent": "auditor",
+        "purpose": "audit",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 5023,
+        "output_tokens": 384,
+        "cost_usd": 0.00069
+      },
+      {
+        "t_rel": "+00:19:28",
+        "agent": "decision",
+        "purpose": "decision",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:54:38",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6958,
+        "output_tokens": 1831,
+        "cost_usd": 0.03223
+      },
+      {
+        "t_rel": "+00:55:35",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 6460,
+        "output_tokens": 1656,
+        "cost_usd": 0.00147
+      },
+      {
+        "t_rel": "+00:59:36",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 9339,
+        "output_tokens": 1852,
+        "cost_usd": 0.0372
+      },
+      {
+        "t_rel": "+01:00:35",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 6452,
+        "output_tokens": 1493,
+        "cost_usd": 0.00139
+      },
+      {
+        "t_rel": "+01:04:36",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 9341,
+        "output_tokens": 1868,
+        "cost_usd": 0.03736
+      },
+      {
+        "t_rel": "+01:05:33",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 6454,
+        "output_tokens": 1212,
+        "cost_usd": 0.00125
+      },
+      {
+        "t_rel": "+01:09:03",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+01:09:13",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 4061,
+        "output_tokens": 1687,
+        "cost_usd": 0.00125
+      },
+      {
+        "t_rel": "+01:16:29",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1699,
+        "output_tokens": 387,
+        "cost_usd": 0.00727
+      },
+      {
+        "t_rel": "+01:16:36",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1108,
+        "output_tokens": 957,
+        "cost_usd": 0.01179
+      },
+      {
+        "t_rel": "+01:16:44",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1133,
+        "output_tokens": 1035,
+        "cost_usd": 0.01262
+      },
+      {
+        "t_rel": "+2d10:41:29",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2860,
+        "output_tokens": 387,
+        "cost_usd": 0.00959
+      },
+      {
+        "t_rel": "+2d10:41:39",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1902,
+        "output_tokens": 1309,
+        "cost_usd": 0.01689
+      },
+      {
+        "t_rel": "+2d10:41:48",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1394,
+        "output_tokens": 1259,
+        "cost_usd": 0.01538
+      },
+      {
+        "t_rel": "+6d04:21:29",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2249,
+        "output_tokens": 235,
+        "cost_usd": 0.00685
+      },
+      {
+        "t_rel": "+6d04:21:38",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1439,
+        "output_tokens": 1122,
+        "cost_usd": 0.0141
+      },
+      {
+        "t_rel": "+6d04:21:42",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1399,
+        "output_tokens": 346,
+        "cost_usd": 0.00626
+      }
+    ],
+    "redaction_notes": [
+      "first-pass redaction done in the source session (names, places, URLs, phones, emails, quotes, absolute times)",
+      "event 2: contact-finder message replaced",
+      "event 3: contact-finder message replaced"
+    ]
+  },
+  {
+    "trace_id": "T3",
+    "business": "Business C",
+    "niche": "dental",
+    "month": "2026-10",
+    "audit_summary": {
+      "score": 0,
+      "issue_labels": [
+        "mobile-friendliness unclear (generic template layout)",
+        "no click-to-call link",
+        "contact page discourages email contact",
+        "generic repetitive service copy",
+        "template/agency footer credit"
+      ]
+    },
+    "review_rounds": {
+      "count": 3,
+      "send_backs": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "result": "send-back",
+          "reason_redacted": "Overstated claim: a highlight said all treatments are 'under one roof', which the facts do not say; a second claim in the About paragraph was also unsupported [details removed: quotes facts]."
+        },
+        {
+          "round": 2,
+          "result": "send-back",
+          "reason_redacted": "FAQ said phone is 'the most reliable way' to reach the practice; the facts list an email and say nothing about reliability. Checker suggested neutral wording [removed: contains phone number]."
+        },
+        {
+          "round": 3,
+          "result": "pass",
+          "reason_redacted": "Approved Business C's site. Everything checks out against the source facts, with no invented claims, hype, or exclamation marks, so this copy is good to go."
+        }
+      ]
+    },
+    "seo_summary": {
+      "overall": 80,
+      "score": {
+        "local": 50,
+        "onpage": 100,
+        "overall": 80,
+        "technical": 90,
+        "performance": 60
+      },
+      "demo_score": {
+        "local": 100,
+        "onpage": 80
+      },
+      "competitors_compared": 4,
+      "on_first_page_for_search": false
+    },
+    "pitch": [
+      {
+        "t_rel": "+00:55:11",
+        "status": "cancelled",
+        "variant": null,
+        "words": 161,
+        "has_link": true,
+        "subject_redacted": "A free website concept for Business C",
+        "approved_t_rel": null,
+        "reviewer_note_redacted": "Rewrite as the no-link 'ask first' email for Gmail outreach: no links, no web address, end with: Would you like me to send it over? Just reply [removed: quoted text]."
+      },
+      {
+        "t_rel": "+2d01:05:10",
+        "status": "pending_approval",
+        "variant": "nolink",
+        "words": 99,
+        "has_link": false,
+        "subject_redacted": "A question about Business C's website",
+        "approved_t_rel": null,
+        "reviewer_note_redacted": null
+      }
+    ],
+    "decision": {
+      "result": "cancelled",
+      "detail": "founder sent the pitch back for a rewrite (no-link variant); the rewritten pitch is still pending_approval",
+      "t_rel": "+1d12:16:01",
+      "reviewer_note_redacted": "Rewrite as the no-link 'ask first' email for Gmail outreach: no links, no web address, end with: Would you like me to send it over? Just reply [removed: quoted text]."
+    },
+    "events": [
+      {
+        "i": 1,
+        "t_rel": "+00:00:00",
+        "step": "audit",
+        "level": "success",
+        "agent": "auditor",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checked 20/20 Business C: score 0s/10, a good candidate."
+      },
+      {
+        "i": 2,
+        "t_rel": "+00:38:08",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Designing Business C's new site."
+      },
+      {
+        "i": 3,
+        "t_rel": "+00:38:23",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business C's site (porcelain, pc_forest). Over to Snow Bell."
+      },
+      {
+        "i": 4,
+        "t_rel": "+00:38:23",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business C: site ready to check"
+      },
+      {
+        "i": 5,
+        "t_rel": "+00:39:08",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business C's site against their real facts."
+      },
+      {
+        "i": 6,
+        "t_rel": "+00:39:14",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business C back to Knight (round 1): Overstated claim: a highlight said all treatments are 'under one roof', which the facts do not say; a second claim in the About paragraph was also unsupported [details removed: quotes facts]."
+      },
+      {
+        "i": 7,
+        "t_rel": "+00:39:14",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business C: needs fixes"
+      },
+      {
+        "i": 8,
+        "t_rel": "+00:43:08",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Snow Bell's notes on Business C's new site."
+      },
+      {
+        "i": 9,
+        "t_rel": "+00:43:16",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business C's site (porcelain, pc_forest). Over to Snow Bell."
+      },
+      {
+        "i": 10,
+        "t_rel": "+00:43:16",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business C: site ready to check"
+      },
+      {
+        "i": 11,
+        "t_rel": "+00:44:08",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business C's site against their real facts."
+      },
+      {
+        "i": 12,
+        "t_rel": "+00:44:13",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business C back to Knight (round 2): FAQ said phone is 'the most reliable way' to reach the practice; the facts list an email and say nothing about reliability. Checker suggested neutral wording [removed: contains phone number]."
+      },
+      {
+        "i": 13,
+        "t_rel": "+00:44:13",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business C: needs fixes"
+      },
+      {
+        "i": 14,
+        "t_rel": "+00:48:09",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Snow Bell's notes on Business C's new site."
+      },
+      {
+        "i": 15,
+        "t_rel": "+00:48:18",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business C's site (porcelain, pc_forest). Over to Snow Bell."
+      },
+      {
+        "i": 16,
+        "t_rel": "+00:48:18",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business C: site ready to check"
+      },
+      {
+        "i": 17,
+        "t_rel": "+00:49:08",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business C's site against their real facts."
+      },
+      {
+        "i": 18,
+        "t_rel": "+00:49:13",
+        "step": "review",
+        "level": "success",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Approved Business C's site. Everything checks out against the source facts, with no invented claims, hype, or exclamation marks, so this copy is good to go."
+      },
+      {
+        "i": 19,
+        "t_rel": "+00:49:13",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "seo",
+        "message_redacted": "Business C: approved, over to Sherlock for the SEO report"
+      },
+      {
+        "i": 20,
+        "t_rel": "+00:51:08",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Starting Business C's SEO and local visibility audit."
+      },
+      {
+        "i": 21,
+        "t_rel": "+00:51:09",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Crawled Business C's site: pages checked, broken links found found, 4 nearby practices to compare."
+      },
+      {
+        "i": 22,
+        "t_rel": "+00:51:57",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google speed test for Business C: 60s/100 on mobile (our concept: 80s/100)."
+      },
+      {
+        "i": 23,
+        "t_rel": "+00:51:58",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google search [removed: search phrase]: Business C is not on the first page."
+      },
+      {
+        "i": 24,
+        "t_rel": "+00:52:09",
+        "step": "seo",
+        "level": "success",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business C's SEO report is ready: 80s/100 overall, 60s/100 on Google's mobile speed test. Over to Nemo."
+      },
+      {
+        "i": 25,
+        "t_rel": "+00:52:09",
+        "step": "handoff",
+        "level": "info",
+        "agent": "seo",
+        "from": "seo",
+        "to": "sender",
+        "message_redacted": "Business C: SEO report ready"
+      },
+      {
+        "i": 26,
+        "t_rel": "+00:55:08",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the pitch email for Business C (with Sherlock's SEO report)."
+      },
+      {
+        "i": 27,
+        "t_rel": "+00:55:11",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Pitch for Business C is ready. Waiting in Muffy's office for approval."
+      },
+      {
+        "i": 28,
+        "t_rel": "+1d12:16:01",
+        "step": "approval",
+        "level": "info",
+        "agent": "human (founder)",
+        "from": null,
+        "to": null,
+        "message_redacted": "Email for Business C sent back for a rewrite: Rewrite as the no-link 'ask first' email for Gmail outreach: no links, no web address, end with: Would you like me to send it over? Just reply [removed: quoted text]."
+      },
+      {
+        "i": 29,
+        "t_rel": "+2d01:05:08",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the pitch email for Business C (with Sherlock's SEO report)."
+      },
+      {
+        "i": 30,
+        "t_rel": "+2d01:05:10",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Pitch for Business C is ready. Waiting in Muffy's office for approval."
+      }
+    ],
+    "ai_calls": [
+      {
+        "t_rel": "+00:00:00",
+        "agent": "auditor",
+        "purpose": "audit",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 4404,
+        "output_tokens": 472,
+        "cost_usd": 0.00068
+      },
+      {
+        "t_rel": "+00:38:19",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5884,
+        "output_tokens": 1443,
+        "cost_usd": 0.0262
+      },
+      {
+        "t_rel": "+00:39:14",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2698,
+        "output_tokens": 1083,
+        "cost_usd": 0.00081
+      },
+      {
+        "t_rel": "+00:43:16",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6742,
+        "output_tokens": 1538,
+        "cost_usd": 0.02886
+      },
+      {
+        "t_rel": "+00:44:13",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2689,
+        "output_tokens": 1043,
+        "cost_usd": 0.00079
+      },
+      {
+        "t_rel": "+00:48:17",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6680,
+        "output_tokens": 1500,
+        "cost_usd": 0.02836
+      },
+      {
+        "t_rel": "+00:49:13",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2684,
+        "output_tokens": 993,
+        "cost_usd": 0.00076
+      },
+      {
+        "t_rel": "+00:51:58",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:52:08",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3964,
+        "output_tokens": 1595,
+        "cost_usd": 0.00119
+      },
+      {
+        "t_rel": "+00:55:11",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2035,
+        "output_tokens": 373,
+        "cost_usd": 0.0078
+      },
+      {
+        "t_rel": "+2d01:05:10",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2286,
+        "output_tokens": 220,
+        "cost_usd": 0.00677
+      }
+    ],
+    "redaction_notes": [
+      "first-pass redaction done in the source session (names, places, URLs, phones, emails, quotes, absolute times)",
+      "audit label paraphrased (was close to site wording)"
+    ]
+  },
+  {
+    "trace_id": "T4",
+    "business": "Business D",
+    "niche": "dental",
+    "month": "2026-10",
+    "audit_summary": {
+      "score": 0,
+      "issue_labels": [
+        "broken placeholder sections (team/products)",
+        "broken placeholder sections (services/prices)",
+        "broken social-media feed embed",
+        "no title tag",
+        "free-webmail contact address"
+      ]
+    },
+    "review_rounds": {
+      "count": 2,
+      "send_backs": 1,
+      "rounds": [
+        {
+          "round": 1,
+          "result": "send-back",
+          "reason_redacted": "Location claims not in the facts: the hero said the practice is in the heart of City X, and a highlight claimed a 'central location' [removed: contains street address]. Checker asked for neutral wording."
+        },
+        {
+          "round": 2,
+          "result": "pass",
+          "reason_redacted": "Approved Business D's site. All the copy matches the source facts for hours, phone, email, address, and services, with no invented claims, hype, or exclamation marks, so it's clear to publish."
+        }
+      ]
+    },
+    "seo_summary": {
+      "overall": 80,
+      "score": {
+        "local": 70,
+        "onpage": 80,
+        "overall": 80,
+        "technical": 100,
+        "performance": 90
+      },
+      "demo_score": {
+        "local": 100,
+        "onpage": 100
+      },
+      "competitors_compared": 4,
+      "on_first_page_for_search": false
+    },
+    "pitch": [
+      {
+        "t_rel": "+00:31:20",
+        "status": "sent",
+        "variant": null,
+        "words": 153,
+        "has_link": true,
+        "subject_redacted": "A free website concept for Business D",
+        "approved_t_rel": "+13:53:26",
+        "reviewer_note_redacted": null
+      }
+    ],
+    "decision": {
+      "result": "approved",
+      "t_rel": "+13:53:26",
+      "reviewer_note_redacted": null,
+      "final_status": "sent"
+    },
+    "events": [
+      {
+        "i": 1,
+        "t_rel": "+00:00:00",
+        "step": "audit",
+        "level": "success",
+        "agent": "auditor",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checked 14/20 Business D: score 0s/10, a good candidate."
+      },
+      {
+        "i": 2,
+        "t_rel": "+00:19:11",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Designing Business D's new site."
+      },
+      {
+        "i": 3,
+        "t_rel": "+00:19:21",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business D's site (facet, fc_aqua). Over to Snow Bell."
+      },
+      {
+        "i": 4,
+        "t_rel": "+00:19:21",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business D: site ready to check"
+      },
+      {
+        "i": 5,
+        "t_rel": "+00:20:11",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business D's site against their real facts."
+      },
+      {
+        "i": 6,
+        "t_rel": "+00:20:18",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business D back to Knight (round 1): Location claims not in the facts: the hero said the practice is in the heart of City X, and a highlight claimed a 'central location' [removed: contains street address]. Checker asked for neutral wording."
+      },
+      {
+        "i": 7,
+        "t_rel": "+00:20:18",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business D: needs fixes"
+      },
+      {
+        "i": 8,
+        "t_rel": "+00:24:13",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Snow Bell's notes on Business D's new site."
+      },
+      {
+        "i": 9,
+        "t_rel": "+00:24:20",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business D's site (facet, fc_aqua). Over to Snow Bell."
+      },
+      {
+        "i": 10,
+        "t_rel": "+00:24:20",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business D: site ready to check"
+      },
+      {
+        "i": 11,
+        "t_rel": "+00:25:13",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business D's site against their real facts."
+      },
+      {
+        "i": 12,
+        "t_rel": "+00:25:18",
+        "step": "review",
+        "level": "success",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Approved Business D's site. All the copy matches the source facts for hours, phone, email, address, and services, with no invented claims, hype, or exclamation marks, so it's clear to publish."
+      },
+      {
+        "i": 13,
+        "t_rel": "+00:25:18",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "seo",
+        "message_redacted": "Business D: approved, over to Sherlock for the SEO report"
+      },
+      {
+        "i": 14,
+        "t_rel": "+00:27:13",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Starting Business D's SEO and local visibility audit."
+      },
+      {
+        "i": 15,
+        "t_rel": "+00:27:15",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Crawled Business D's site: pages checked, broken links found found, 4 nearby practices to compare."
+      },
+      {
+        "i": 16,
+        "t_rel": "+00:27:38",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google speed test for Business D: –/100 on mobile (our concept: 80s/100)."
+      },
+      {
+        "i": 17,
+        "t_rel": "+00:27:40",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google search [removed: search phrase]: Business D is not on the first page."
+      },
+      {
+        "i": 18,
+        "t_rel": "+00:27:49",
+        "step": "seo",
+        "level": "success",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business D's SEO report is ready: 80s/100 overall. Over to Nemo."
+      },
+      {
+        "i": 19,
+        "t_rel": "+00:27:49",
+        "step": "handoff",
+        "level": "info",
+        "agent": "seo",
+        "from": "seo",
+        "to": "sender",
+        "message_redacted": "Business D: SEO report ready"
+      },
+      {
+        "i": 20,
+        "t_rel": "+00:31:16",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the pitch email for Business D (with Sherlock's SEO report)."
+      },
+      {
+        "i": 21,
+        "t_rel": "+00:31:20",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Pitch for Business D is ready. Waiting in Muffy's office for approval."
+      },
+      {
+        "i": 22,
+        "t_rel": "+13:53:26",
+        "step": "approval",
+        "level": "success",
+        "agent": "human (founder)",
+        "from": null,
+        "to": null,
+        "message_redacted": "Muffy approved the pitch email for Business D."
+      },
+      {
+        "i": 23,
+        "t_rel": "+6d04:53:16",
+        "step": "send",
+        "level": "success",
+        "agent": "sender",
+        "from": null,
+        "to": null,
+        "message_redacted": "Pitch sent to Business D (2/2 today)."
+      },
+      {
+        "i": 24,
+        "t_rel": "+6d14:08:24",
+        "step": "followup",
+        "level": "info",
+        "agent": "followup",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business D just opened their demo"
+      },
+      {
+        "i": 25,
+        "t_rel": "+6d14:09:24",
+        "step": "followup",
+        "level": "info",
+        "agent": "followup",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business D is hot: spent 1 min on their demo"
+      }
+    ],
+    "ai_calls": [
+      {
+        "t_rel": "+00:00:00",
+        "agent": "auditor",
+        "purpose": "audit",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3853,
+        "output_tokens": 578,
+        "cost_usd": 0.00067
+      },
+      {
+        "t_rel": "+00:19:20",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 5707,
+        "output_tokens": 1190,
+        "cost_usd": 0.02331
+      },
+      {
+        "t_rel": "+00:20:18",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2437,
+        "output_tokens": 940,
+        "cost_usd": 0.00071
+      },
+      {
+        "t_rel": "+00:24:20",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 6526,
+        "output_tokens": 1276,
+        "cost_usd": 0.02581
+      },
+      {
+        "t_rel": "+00:25:18",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2437,
+        "output_tokens": 548,
+        "cost_usd": 0.00052
+      },
+      {
+        "t_rel": "+00:27:40",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:27:49",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3844,
+        "output_tokens": 1733,
+        "cost_usd": 0.00125
+      },
+      {
+        "t_rel": "+00:31:20",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1880,
+        "output_tokens": 362,
+        "cost_usd": 0.00738
+      }
+    ],
+    "redaction_notes": [
+      "first-pass redaction done in the source session (names, places, URLs, phones, emails, quotes, absolute times)"
+    ]
+  },
+  {
+    "trace_id": "T5",
+    "business": "Business E",
+    "niche": "logistics",
+    "month": "2026-10",
+    "audit_summary": {
+      "score": 0,
+      "issue_labels": [
+        "no meta description",
+        "legacy technology flagged (Flash/frames)",
+        "no click-to-call link",
+        "no online booking",
+        "inconsistent contact details and hours"
+      ]
+    },
+    "review_rounds": {
+      "count": 2,
+      "send_backs": 1,
+      "rounds": [
+        {
+          "round": 1,
+          "result": "send-back",
+          "reason_redacted": "Coverage overstated: copy claimed road freight nationwide and abroad; the source only lists a local road rate. Checker asked to limit it to local road freight or drop the claim."
+        },
+        {
+          "round": 2,
+          "result": "pass",
+          "reason_redacted": "Approved Business E's site. Bolt, the concept copy checks out against the site: every service, office, phone number, hours line and a specific goods policy is supported, and the spelling matches the local standard."
+        }
+      ]
+    },
+    "seo_summary": {
+      "overall": 40,
+      "score": {
+        "local": 20,
+        "onpage": 40,
+        "overall": 40,
+        "technical": 80,
+        "performance": 50
+      },
+      "demo_score": {
+        "local": 90,
+        "onpage": 100
+      },
+      "competitors_compared": 4,
+      "on_first_page_for_search": false
+    },
+    "pitch": [
+      {
+        "t_rel": "+1d10:02:37",
+        "status": "backup",
+        "variant": null,
+        "words": 161,
+        "has_link": true,
+        "subject_redacted": "A free website concept for Business E",
+        "approved_t_rel": "+4d10:42:45",
+        "reviewer_note_redacted": null
+      }
+    ],
+    "decision": {
+      "result": "approved",
+      "t_rel": "+4d10:42:45",
+      "reviewer_note_redacted": null,
+      "final_status": "backup"
+    },
+    "events": [
+      {
+        "i": 1,
+        "t_rel": "+00:00:00",
+        "step": "audit",
+        "level": "success",
+        "agent": "auditor",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checked 3/30 Business E: score 0s/10, a good candidate."
+      },
+      {
+        "i": 2,
+        "t_rel": "+00:15:25",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Designing Business E's new site (trade template)."
+      },
+      {
+        "i": 3,
+        "t_rel": "+00:15:43",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business E's site (trade template, navy). Over to Ledger."
+      },
+      {
+        "i": 4,
+        "t_rel": "+00:15:43",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business E: site ready to check"
+      },
+      {
+        "i": 5,
+        "t_rel": "+00:16:26",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business E's site against their real facts."
+      },
+      {
+        "i": 6,
+        "t_rel": "+00:16:35",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Sent Business E back to Bolt (round 1): Coverage overstated: copy claimed road freight nationwide and abroad; the source only lists a local road rate. Checker asked to limit it to local road freight or drop the claim."
+      },
+      {
+        "i": 7,
+        "t_rel": "+00:16:35",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "developer",
+        "message_redacted": "Business E: needs fixes"
+      },
+      {
+        "i": 8,
+        "t_rel": "+00:20:26",
+        "step": "build",
+        "level": "info",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Fixing Ledger's notes on Business E's new site (trade template)."
+      },
+      {
+        "i": 9,
+        "t_rel": "+00:20:36",
+        "step": "build",
+        "level": "success",
+        "agent": "developer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Built Business E's site (trade template, navy). Over to Ledger."
+      },
+      {
+        "i": 10,
+        "t_rel": "+00:20:36",
+        "step": "handoff",
+        "level": "info",
+        "agent": "developer",
+        "from": "developer",
+        "to": "checker",
+        "message_redacted": "Business E: site ready to check"
+      },
+      {
+        "i": 11,
+        "t_rel": "+00:21:25",
+        "step": "review",
+        "level": "info",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Checking Business E's site against their real facts."
+      },
+      {
+        "i": 12,
+        "t_rel": "+00:21:32",
+        "step": "review",
+        "level": "success",
+        "agent": "checker",
+        "from": null,
+        "to": null,
+        "message_redacted": "Approved Business E's site. Bolt, the concept copy checks out against the site: every service, office, phone number, hours line and a specific goods policy is supported, and the spelling matches the local standard."
+      },
+      {
+        "i": 13,
+        "t_rel": "+00:21:32",
+        "step": "handoff",
+        "level": "info",
+        "agent": "checker",
+        "from": "checker",
+        "to": "seo",
+        "message_redacted": "Business E: approved, over to Radar for the SEO report"
+      },
+      {
+        "i": 14,
+        "t_rel": "+00:28:26",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Starting Business E's SEO and local visibility audit."
+      },
+      {
+        "i": 15,
+        "t_rel": "+00:28:30",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Crawled Business E's site: pages checked, broken links found found, 4 nearby practices to compare."
+      },
+      {
+        "i": 16,
+        "t_rel": "+00:29:05",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google speed test for Business E: 40s/100 on mobile (our concept: 70s/100)."
+      },
+      {
+        "i": 17,
+        "t_rel": "+00:29:47",
+        "step": "seo",
+        "level": "info",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Google search [removed: search phrase]: Business E is not on the first page."
+      },
+      {
+        "i": 18,
+        "t_rel": "+00:29:57",
+        "step": "seo",
+        "level": "success",
+        "agent": "seo",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business E's SEO report is ready: 40s/100 overall, 40s/100 on Google's mobile speed test. Over to Quill."
+      },
+      {
+        "i": 19,
+        "t_rel": "+00:29:58",
+        "step": "handoff",
+        "level": "info",
+        "agent": "seo",
+        "from": "seo",
+        "to": "sender",
+        "message_redacted": "Business E: SEO report ready"
+      },
+      {
+        "i": 20,
+        "t_rel": "+01:20:27",
+        "step": "decision",
+        "level": "success",
+        "agent": "contact-finder",
+        "from": null,
+        "to": null,
+        "message_redacted": "[removed: contact-research step (company register + LinkedIn lookup). Details withheld for privacy.]"
+      },
+      {
+        "i": 21,
+        "t_rel": "+1d06:30:26",
+        "step": "decision",
+        "level": "info",
+        "agent": "contact-finder",
+        "from": null,
+        "to": null,
+        "message_redacted": "[removed: contact-research step (company register + LinkedIn lookup). Details withheld for privacy.]"
+      },
+      {
+        "i": 22,
+        "t_rel": "+1d10:02:25",
+        "step": "write",
+        "level": "info",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "Writing the LinkedIn note, message and backup email for Business E (with Radar's SEO report)."
+      },
+      {
+        "i": 23,
+        "t_rel": "+1d10:02:37",
+        "step": "write",
+        "level": "success",
+        "agent": "writer",
+        "from": null,
+        "to": null,
+        "message_redacted": "LinkedIn note, message and backup email for Business E are ready. Waiting in Mani's office for approval."
+      },
+      {
+        "i": 24,
+        "t_rel": "+4d10:42:45",
+        "step": "approval",
+        "level": "success",
+        "agent": "human (founder)",
+        "from": null,
+        "to": null,
+        "message_redacted": "Mani approved the LinkedIn note, message and backup email for Business E. It's on the LinkedIn page."
+      },
+      {
+        "i": 25,
+        "t_rel": "+6d08:06:53",
+        "step": "linkedin",
+        "level": "info",
+        "agent": "linkedin",
+        "from": null,
+        "to": null,
+        "message_redacted": "The founder sent a LinkedIn connection request to Business E's director (3 today)."
+      },
+      {
+        "i": 26,
+        "t_rel": "+13d08:13:26",
+        "step": "followup",
+        "level": "info",
+        "agent": "followup",
+        "from": null,
+        "to": null,
+        "message_redacted": "Business E (LinkedIn): The connection request is 7 days old and not accepted: withdraw it and send the backup email instead?"
+      }
+    ],
+    "ai_calls": [
+      {
+        "t_rel": "+00:00:00",
+        "agent": "auditor",
+        "purpose": "audit",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 9775,
+        "output_tokens": 503,
+        "cost_usd": 0.00123
+      },
+      {
+        "t_rel": "+00:15:38",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 10811,
+        "output_tokens": 1747,
+        "cost_usd": 0.03909
+      },
+      {
+        "t_rel": "+00:16:35",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 10209,
+        "output_tokens": 1748,
+        "cost_usd": 0.00189
+      },
+      {
+        "t_rel": "+00:20:35",
+        "agent": "developer",
+        "purpose": "build",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 13200,
+        "output_tokens": 1818,
+        "cost_usd": 0.04458
+      },
+      {
+        "t_rel": "+00:21:32",
+        "agent": "checker",
+        "purpose": "review",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 10214,
+        "output_tokens": 1463,
+        "cost_usd": 0.00175
+      },
+      {
+        "t_rel": "+00:29:46",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+00:29:57",
+        "agent": "seo",
+        "purpose": "seo",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 4034,
+        "output_tokens": 1653,
+        "cost_usd": 0.00123
+      },
+      {
+        "t_rel": "+03:40:26",
+        "agent": "decision",
+        "purpose": "decision",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+1d06:30:26",
+        "agent": "decision",
+        "purpose": "decision",
+        "model": "apify",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.00455
+      },
+      {
+        "t_rel": "+1d10:02:28",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 2076,
+        "output_tokens": 380,
+        "cost_usd": 0.00795
+      },
+      {
+        "t_rel": "+1d10:02:37",
+        "agent": "sender",
+        "purpose": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 1335,
+        "output_tokens": 1096,
+        "cost_usd": 0.01363
+      }
+    ],
+    "redaction_notes": [
+      "first-pass redaction done in the source session (names, places, URLs, phones, emails, quotes, absolute times)",
+      "event 6: country removed",
+      "event 12: spelling-locale hint removed",
+      "event 20: contact-finder message replaced",
+      "event 21: contact-finder message replaced",
+      "event 25: founder's name removed"
+    ]
+  }
+]
